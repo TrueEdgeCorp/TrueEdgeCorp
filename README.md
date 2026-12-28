@@ -22,7 +22,7 @@ I am transitioning from a background in high-volume logistics and operations int
 | **Cloud & Identity** | Microsoft Azure, Entra ID (Azure AD), RBAC, Microsoft Sentinel |
 | **Operating Systems** | Linux (Ubuntu/Kali), Windows Server, Windows 10/11 |
 | **Networking & Security** | TCP/IP, Subnetting, Wireshark, Nmap, Firewalls, VPNs |
-| **Scripting & Version Control** | Git, GitHub, Bash, PowerShell, Python (Foundational), HTML/CSS |
+| **Scripting & Automation** | Git, GitHub, Bash, PowerShell, Python (Foundational), AI |
 
 ---
 
